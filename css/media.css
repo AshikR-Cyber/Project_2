@@ -1,0 +1,400 @@
+/*=== XL =====*/
+@media(min-width:1200px) and (max-width:1399.98px){
+    .text h1 {
+        font-size: 44px;
+    }
+    .overlay {
+        bottom: -140px;
+    }
+    .left h2 {
+        font-size: 31px;
+        line-height: 50px;
+    }
+}
+/*=== Large =====*/
+@media(min-width:992px) and (max-width:1199.98px){
+    .text h1 {
+        font-size: 38px;
+        line-height: 46px;
+        padding-bottom: 40px;
+    }
+    .text p {
+        padding-right: 108px;
+    }
+    .relevant-item {
+        padding: 40px;
+    }
+    .benifits-text h3 {
+        font-size: 18px;
+    }
+    .benifits-text {
+        padding: 16px;
+        bottom: -10px;
+    }
+    .sermons-left {
+        padding: 47px 25px;
+    }
+    .sermons-left h2 {
+        padding-bottom: 0;
+        font-size: 17px;
+    }
+    .left h2 {
+        font-size: 22px;
+        line-height: 28px;
+    }
+
+    .sermons-left p {
+        padding-bottom: 0;
+        line-height: 19px;
+    }
+    .register a {
+        padding: 15px 40px;
+    }
+    .register {
+        padding-top: 15px;
+    }
+    .left p {
+        padding-right: 36px;
+
+    }
+    .blog-item h3 {
+        font-size: 22px;
+    }
+    .blog-item {
+        padding: 20px 18px;
+    }
+    .footer-item h2 {
+        font-size: 24px
+    }
+    .footer-item button {
+
+        padding: 24px 32px;
+    }
+}
+/*=== Medium =====*/
+@media(min-width:768px) and (max-width:991.98px){
+    .navbar-nav .nav-link {
+        padding: 0 15px!important;
+    }
+    .con-btn a {
+        padding: 12px 18px;
+    }
+    .navbar-expand-md .navbar-nav {
+        align-items: center;
+        padding: 24px 0;
+    }
+    .text h1 {
+        font-size: 34px;
+        line-height: 48px;
+        padding-bottom: 40px;
+    }
+    .text p::after {
+        bottom: 10px;
+    }
+    .text p {
+        padding-top: 70px;
+    }
+    .navbar {
+        padding: 0!important;;
+    }
+    #relevant {
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+    .relevant-item {
+        padding: 20px;
+    }
+    .com-btn {
+        padding-top: 50px;
+    }
+    .benifits-item {
+        margin-bottom: 24px;
+    }
+    .server-content {
+        padding: 24px 30px;
+    }
+    .blog-item {
+        margin-bottom: 24px;
+    }
+}
+
+
+/*=== Small =====*/
+@media(min-width:576px) and (max-width:767.98px){
+    .text h1 {
+        font-size: 30px;
+        line-height: 30px;
+        padding-bottom: 30px;
+    }
+    
+    .text a {
+        padding: 10px 30px;
+    }
+    .text h4 {
+        font-size: 12px;
+        padding-bottom: 10px;
+        padding-top: 10px;
+    }
+    .text p {
+        padding-top: 50px;
+    }
+    .navbar {
+        padding: 10px 0!important;
+    }
+    .navbar-toggler i {
+        color: #fff;
+    }
+    .navbar-toggler:focus {
+        box-shadow: none;
+    }
+    .navbar-toggler {
+        border: 0;
+    }
+    .navbar-brand  img {
+        width: 85px;
+    }
+    .navbar-nav {
+        margin-left: 0;
+        text-align: center;
+        padding: 25px 0;
+        background: #262626;
+    }
+    .navbar-nav .nav-item {
+        padding: 5px 0;
+    }
+    .con-btn a {
+        padding: 10px 30px;
+    }
+    #relevant {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+    .relevant-item {
+        padding: 20px;
+    }
+    .relevant-item h3 {
+        font-size: 24px;
+        line-height: 36px;
+    }
+    .relevant-item p {
+        font-size: 13px;
+        padding-right: 0px;
+    }
+    .com-btn a {
+        padding: 15px 30px;
+    }
+    .com-btn {
+        padding-bottom: 15px;
+        padding-top: 50px;
+    }
+    #benifits {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+    .benifits-item {
+        margin-bottom: 24px;
+    }
+    .benifits-text h3 {
+        font-size: 22px;
+    }
+    .benifits-text {
+        bottom: -30px;
+    }
+    #sermons {
+        padding-top: 70px;
+        padding-bottom: 100px;
+    }
+    .left h2 {
+        font-size: 35px;
+        line-height: 40px;
+        padding-bottom: 0;
+    }
+    .server-content {
+        background-color: #fff;
+        padding: 25px 50px;
+        border-bottom: 16px solid #FFD2A4;
+    }
+    #blog {
+        padding-top: 70px;
+        padding-bottom: 30px;
+    }
+    .blog-item {
+        padding: 24px 20px;
+        margin-bottom: 24px;
+    }
+    .blog-item h3 {
+        font-size: 22px;
+        padding-bottom: 10px;
+    }
+    .blog-item p {
+        padding-bottom: 20px;
+    }
+    .footer-item h2 {
+        font-size: 20px;
+        line-height: 27px;
+        padding-right: 0px;
+    }
+    .footer-item button {
+        padding: 15px 15px;
+    }
+    .footer-item input {
+        padding: 10px;
+    }
+    .footer-item input::placeholder {
+        font-size: 12px;
+    }
+    .social i {
+        margin-right: 15px;
+    }
+}
+/*===== Xtra Small ======*/
+@media(max-width:575.98px){
+    .text h1 {
+        font-size: 18px;
+        line-height: 30px;
+        padding-bottom: 10px;
+    }
+    .banner-content {
+        width: auto!important; 
+        height: auto!important;
+    }
+    .text a {
+        padding: 10px 30px;
+    }
+    .text h4 {
+        font-size: 12px;
+        padding-bottom: 0;
+        padding-top: 10px;
+    }
+    .navbar {
+        padding: 10px 0!important;
+    }
+    .navbar-toggler i {
+        color: #fff;
+    }
+    .navbar-toggler:focus {
+        box-shadow: none;
+    }
+    .navbar-toggler {
+        border: 0;
+    }
+    .navbar-brand  img {
+        width: 85px;
+    }
+    .navbar-nav {
+        margin-left: 0;
+        text-align: center;
+        padding: 25px 0;
+        background: #262626;
+    }
+    .navbar-nav .nav-item {
+        padding: 5px 0;
+    }
+    .con-btn a {
+        padding: 10px 30px;
+    }
+    #relevant {
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+    .text p {
+        font-size: 12px;
+        line-height: 24px;
+        padding-left: 30px;
+        padding-right: 0;
+    }
+    .text p {
+        padding-top: 20px;
+    }
+    .text p::after {
+        bottom: 10px;
+    }
+    .headline h2 {
+        font-size: 36px;
+        line-height: 44px;
+    }
+    .headline {
+        padding-bottom: 30px;
+    }
+    .relevant-item {
+        padding: 30px;
+        margin-bottom: 20px;
+    }
+    .relevant-item p {
+        padding-right: 0;
+    }
+    .com-btn {
+        margin-top: 30px;
+    }
+    .com-btn a {
+        padding: 15px 50px;
+    }
+    #compassion {
+        padding-top: 25px;
+    }
+    #benifits {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+    .benifits-item {
+        margin-bottom: 20px;
+    }
+    .sermons-left {
+        padding: 58px 20px;
+    }
+    .server-content {
+        padding: 12px 15px;
+    }
+    .left h2 {
+        font-size: 20px;
+        line-height: 24px;
+        padding-right: 0;
+        padding-bottom: 0;
+    }
+    #sermons {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+    .left p {
+        font-size: 12px;
+        padding-right: 0;
+        padding-bottom: 0px;
+    }
+    .left a {
+        padding: 10px 30px;
+        line-height: 14px;
+        font-size: 14px;
+    }
+    .server-content {
+        border-bottom: 5px solid #FFD2A4;
+    }
+    .left {
+        padding-bottom: 10px;
+    }
+    .view-btn a {
+        font-size: 18px;
+    }
+    #blog {
+        padding: 60px 0;
+    }
+    .blog-item {
+        margin-bottom: 20px;
+    }
+    .footer-item {
+        padding-bottom: 20px;
+    }
+    .footer-item h2 {
+        font-size: 23px;
+        line-height: 36px;
+        padding-right: 0
+    }
+    .footer-item button {
+        padding: 18px 32px;
+    }
+    .footer-item input {
+        padding: 14px;
+    }
+    footer {
+        padding: 30px 0;
+    }
+}
